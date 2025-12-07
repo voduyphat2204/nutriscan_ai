@@ -1,0 +1,7 @@
+{
+  "name": "NutriScan AI",
+  "description": "A personal nutrition assistant that scans food labels, analyzes ingredients against your health profile, and provides AI-powered dietary advice.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
